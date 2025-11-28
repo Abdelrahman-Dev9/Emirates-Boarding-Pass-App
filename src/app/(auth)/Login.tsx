@@ -1,10 +1,11 @@
 import { View, Text, Image, TextInput, TouchableOpacity } from "react-native";
 import React from "react";
 import { SafeAreaView } from "react-native-safe-area-context";
+import { router } from "expo-router";
 
 const Login = () => {
   return (
-    <SafeAreaView className="flex-1 bg-[#0B655A]">
+    <SafeAreaView className="flex-1 bg-backgroundColor">
       <View className="items-center mx-5">
         <Image
           source={require("assets/icons/logo.png")}
@@ -45,7 +46,9 @@ const Login = () => {
         </TouchableOpacity>
         <View className="flex-row gap-2 mt-5">
           <Text className="text-primary">Don’t have an accont ?</Text>
-          <Text className="font-semibold text-primary">Sign up.</Text>
+          <TouchableOpacity onPress={() => router.push("/(auth)/Register")}>
+            <Text className="font-semibold text-primary">Sign up.</Text>
+          </TouchableOpacity>
         </View>
       </View>
     </SafeAreaView>

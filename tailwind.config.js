@@ -7,6 +7,7 @@ module.exports = {
       colors: {
         primary: "#F8F6E7",
         btn: "#FF8A63",
+        backgroundColor: "#0B655A",
       },
     },
   },
