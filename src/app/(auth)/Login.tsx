@@ -41,7 +41,10 @@ const Login = () => {
           />
         </View>
         <Text className="mt-10 text-primary">Forget Password?</Text>
-        <TouchableOpacity className="items-center p-7  mt-10 bg-btn rounded-[25px] w-full">
+        <TouchableOpacity
+          className="items-center p-7  mt-10 bg-btn rounded-[25px] w-full"
+          onPress={() => router.push("/(drawer)/MyFlights")}
+        >
           <Text className="font-semibold text-white text-[18px]">Log in</Text>
         </TouchableOpacity>
         <View className="flex-row gap-2 mt-5">
