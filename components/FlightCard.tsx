@@ -1,10 +1,11 @@
-import { View, Text, Image } from "react-native";
+import { View, Text, Image, TouchableOpacity } from "react-native";
 import React from "react";
+import { router } from "expo-router";
 
 const FlightCard = () => {
   return (
-    <View className="">
-      <View className="flex-row items-center justify-center gap-10 p-4 mt-5 bg-white rounded-full">
+    <TouchableOpacity onPress={() => router.push("/(drawer)/BookFlight")}>
+      <View className="flex-row items-center justify-center gap-10 p-4 mt-5 bg-white rounded-[25px]">
         <View className="gap-10">
           <View>
             <Text className="text-[24px] text-backgroundColor">CGK</Text>
@@ -30,7 +31,7 @@ const FlightCard = () => {
           </View>
         </View>
       </View>
-    </View>
+    </TouchableOpacity>
   );
 };
 
